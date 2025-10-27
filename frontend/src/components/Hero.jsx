@@ -4,11 +4,11 @@ import { Link } from "react-router-dom";
 
 export default function Hero() {
   const partnerLogos = [
-    { src: "/scopus.jpg", alt: "Elsevier" },
-    { src: "/springer.jpg", alt: "Springer" },
+    { src: "scopus.jpg", alt: "Elsevier" },
+    { src: "springer.jpg", alt: "Springer" },
     { src: "Picture3.jpg", alt: "IEEE" },
-    { src: "/Picture4.jpg", alt: "ACM" },
-    // { src: "/Picture5.jpg", alt: "Wiley" },
+    { src: "Picture4.jpg", alt: "ACM" },
+    // { src: "Picture5.jpg", alt: "Wiley" },
     
   ];
   const duplicatedLogos = [...partnerLogos, ...partnerLogos];
@@ -22,7 +22,7 @@ export default function Hero() {
         <div className="text-center">
           <div className="mb-8">
             <img
-              src="/logo.png?height=120&width=120"
+              src="logo.png?height=120&width=120"
               alt="ICRTET 2025 Logo"
               className="mx-auto h-37 w-37 mb-6"
             />
@@ -104,7 +104,7 @@ export default function Hero() {
           </div>
           <div className="mt-12">
             <img
-              src="/QR.jpg"
+              src="QR.jpg"
               alt="Registration QR Code"
               className="mx-auto h-24 w-24"
             />

@@ -30,7 +30,7 @@ export default function Navbar({ activeSection, scrollToSection }) {
           <div className="flex items-center space-x-2">
 
              <img
-              src="/logo.png?height=120&width=120"
+              src="logo.png?height=120&width=120"
               alt="ICRTET 2025 Logo"
               className="mx-auto h-15 w-15 mb-6 mt-[30px]"
             />

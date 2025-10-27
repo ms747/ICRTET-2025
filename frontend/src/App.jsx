@@ -18,7 +18,7 @@ const App = () => {
     }
   }
   return (
-    <Router>
+    <Router basename="/ICRTET-2026">
        <Navbar scrollToSection={scrollToSection} />
       <Routes>
         <Route path="/" element={<ICRTETConference/>}/>

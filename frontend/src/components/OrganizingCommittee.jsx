@@ -5,27 +5,27 @@ export default function OrganizingCommittee() {
     {
       name: "Hon. Dr. D. Y. Patil",
       title: "Founder, D. Y. Patil Education Society",
-      image: "/dyp.png",
+      image: "dyp.png",
     },
     {
       name: "Hon. Dr. Sanjay D. Patil",
       title: "President, D. Y. Patil Trust",
-      image: "/sp.jpg",
+      image: "sp.jpg",
     },
     {
       name: "Hon. Satej D. Patil",
       title: "Vice-President, D.Y.Patil Trust",
-      image: "/sp2.jpg",
+      image: "sp2.jpg",
     },
     {
       name: "Hon. Ruturaj S. Patil",
       title: "Trustee, D.Y.Patil Trust",
-      image: "/rp.jpeg",
+      image: "rp.jpeg",
     },
     {
       name: "Hon. Prithviraj Patil",
       title: "Trustee, D.Y.Patil Trust",
-      image: "/pp.jpeg",
+      image: "pp.jpeg",
     },
   ]
 
@@ -33,17 +33,17 @@ export default function OrganizingCommittee() {
     {
       name: "Dr. A.K. Gupta",
       title: "Executive Director, DY Patil University",
-      image: "/ak.jpeg",
+      image: "ak.jpeg",
     },
     {
       name: "Dr. S.D. Chede",
       title: "Principal, DYPCET Kolhapur",
-      image: "/chede.png",
+      image: "chede.png",
     },
     {
       name: "Prof. Dr. L. V. Malade",
       title: "Registrar, DYPCET Kolhapur",
-      image: "/lm.jpg",
+      image: "lm.jpg",
     },
   ]
 
@@ -51,7 +51,7 @@ export default function OrganizingCommittee() {
     {
       name: "Dr. Mrs. Manisha Bhanuse",
       title: "Conference Convenor & Coordinator",
-      image: "/mb.jpg",
+      image: "mb.jpg",
     },
   ]
 
@@ -59,72 +59,72 @@ export default function OrganizingCommittee() {
     {
       name: "Dr. Amol Jadhav",
       department: "Computer Science & Engineering",
-      image: "/amol.jpg",
+      image: "amol.jpg",
     },
     {
       name: "Mrs. Padmavati Pise",
       department: "E & TC Engineering",
-      image: "/e&tc.jpg",
+      image: "e&tc.jpg",
     },
     {
       name: "Dr. Sunny Mohite",
       department: "International Affairs",
-      image: "/if.jpg",
+      image: "if.jpg",
     },
     {
       name: "Dr. B. D. Vhanmore",
       department: "General Engineering",
-      image: "/ge.jpg",
+      image: "ge.jpg",
     },
     {
       name: "Dr. Pralhad Gavali",
       department: "Computer Science & Engineering",
-      image: "/cse.jpg",
+      image: "cse.jpg",
     },
     {
       name: "Dr. Yogesh Danolikar",
       department: "Chemical Engineering",
-      image: "/chem.jpg",
+      image: "chem.jpg",
     },
     {
       name: "Dr. Ajim Sutar",
       department: "Civil Engineering",
-      image: "/civ.jpg",
+      image: "civ.jpg",
     },
     {
       name: "Ms. Rajanigandha Patil",
       department: "CSE (AIML)",
-      image: "/aiml.jpg",
+      image: "aiml.jpg",
     },
     {
       name: "Tejashri Deokar",
       department: "CSE (DS)",
-      image: "/ds.jpg",
+      image: "ds.jpg",
     },
   ]
 
   const advisoryCommitteeMembers = [
-    { name: "Dr. Amarsinh Jadhav", affiliation: "Dean (R & D)", image: "/deanrnd.jpg" },
-    { name: "Dr. T. B. MohitePatil", affiliation: "HoD, E & TC", image: "/hodentc.jpg" },
-    { name: "Dr. K. T. Jadhav", affiliation: "HoD, Chemical", image: "/hodchem.jpg" },
-    { name: "Dr. K. Mane", affiliation: "HoD, Civil", image: "/hodciv.png" },
-    { name: "Ms. Radhika Dhanal", affiliation: "HoD, CSE", image: "/hodcse.jpg" },
-    { name: "Mr. Indrajeet Jadhav", affiliation: "HoD, Arch.", image: "/hodarch.jpg" },
+    { name: "Dr. Amarsinh Jadhav", affiliation: "Dean (R & D)", image: "deanrnd.jpg" },
+    { name: "Dr. T. B. MohitePatil", affiliation: "HoD, E & TC", image: "hodentc.jpg" },
+    { name: "Dr. K. T. Jadhav", affiliation: "HoD, Chemical", image: "hodchem.jpg" },
+    { name: "Dr. K. Mane", affiliation: "HoD, Civil", image: "hodciv.png" },
+    { name: "Ms. Radhika Dhanal", affiliation: "HoD, CSE", image: "hodcse.jpg" },
+    { name: "Mr. Indrajeet Jadhav", affiliation: "HoD, Arch.", image: "hodarch.jpg" },
     {
       name: "Dr. Siddheshwar Patil",
       affiliation: "HoD, AIML",
-      image: "/hodaiml.jpg",
+      image: "hodaiml.jpg",
     },
-    { name: "Dr. Ganesh Pujari", affiliation: "HoD, DS", image: "/hodds.jpg" },
+    { name: "Dr. Ganesh Pujari", affiliation: "HoD, DS", image: "hodds.jpg" },
   ]
 
   const studentCommittee = [
     { name: "Ayush Karnewar", phone: "+91 9960670950", image: "ak.jpg" },
-    { name: "Tufailahamad Sayyad", phone: "+91 8421120445", image: "/ts.jpg" },
-    { name: "Mukta Tamhankar", phone: "+91 9405488622", image: "/mt.jpg" },
-    { name: "Ritwik Kanojia", phone: "+91 7777086457", image: "/rk.jpg" },
-    { name: "Prathamesh Sargar", phone: "+91 8010618424", image: "/ps.jpg" },
-    { name: "Sahil Chavan", phone: "+91 9307480797", image: "/sc.jpg" },
+    { name: "Tufailahamad Sayyad", phone: "+91 8421120445", image: "ts.jpg" },
+    { name: "Mukta Tamhankar", phone: "+91 9405488622", image: "mt.jpg" },
+    { name: "Ritwik Kanojia", phone: "+91 7777086457", image: "rk.jpg" },
+    { name: "Prathamesh Sargar", phone: "+91 8010618424", image: "ps.jpg" },
+    { name: "Sahil Chavan", phone: "+91 9307480797", image: "sc.jpg" },
   ]
 
   return (
